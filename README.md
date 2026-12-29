@@ -2,4 +2,4 @@
 
 ### 你好，我是 hahasakura 👋
 
-[我的仓库](https://github.com/hahasakura?tab=repositories)　·　[暗影军团 · 横幅原图](./shadow-monarch.jpg)
+[我的仓库](https://github.com/hahasakura?tab=repositories)　
